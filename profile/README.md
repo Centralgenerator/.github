@@ -17,6 +17,6 @@
 
 ---
 
-**Members:** the lab's services live on a private Tailscale network. Connect to Tailscale first, then open privatehosts.net.
+**Members:** the lab's services live on a private Tailscale network. Connect to Tailscale first, then open [privatehosts.net](https://privatehosts.net/).
 
 **Report abuse or a security issue:** abuse@centralgenerator.org ([security.txt](https://centralgenerator.org/.well-known/security.txt))
