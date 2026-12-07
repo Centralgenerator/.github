@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  A small private lab of self-hosted services, run on our own hardware and watched over by our own security agent.
+  A small private lab of self-hosted services.
 </p>
 
 <p align="center">
